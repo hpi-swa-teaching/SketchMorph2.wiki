@@ -1,0 +1,1 @@
+This is an ImageMorph that displays the [[backend|M2Backend]]'s form to the user and handles mouse input that it relays to the backend.
