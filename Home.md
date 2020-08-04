@@ -12,4 +12,5 @@ The frontend; handles the user interface
 ### [[M2Backend]]
 The backend; handles user interaction from the frontend and implements the provided tools
 
-## 
+## The [[Undo]] functionality
+As how this works might not be completely intuitive at first glance, we felt that it should be explained in a little more detail.
