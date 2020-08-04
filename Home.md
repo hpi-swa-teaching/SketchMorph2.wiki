@@ -1,4 +1,4 @@
-#Welcome to the SketchMorph2 wiki!
+# Welcome to the SketchMorph2 wiki!
 
 
 ## Components
