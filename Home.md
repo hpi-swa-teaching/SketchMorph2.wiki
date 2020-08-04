@@ -1,7 +1,8 @@
 # Welcome to the SketchMorph2 wiki!
+This package contains a flexible backend and user friendly Morphic frontend for image editing within Squeak.\
+To get an overview about this project, have a look at this wiki, where some of the design choices are explained.
 
-
-## Components
+## Components of this Project
 ### SketchMorph2
 Name of the package; includes the backend and frontend
 
@@ -10,3 +11,5 @@ The frontend; handles the user interface
 
 ### [[M2Backend]]
 The backend; handles user interaction from the frontend and implements the provided tools
+
+## 
