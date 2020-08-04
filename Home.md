@@ -7,7 +7,7 @@ To get an overview about this project, have a look at this wiki, where some of t
 Name of the package; includes the backend and frontend
 
 ### [[MorphicMonet]]
-The frontend; handles the user interface
+The frontend; handles the user interface and displays the [[M2Canvas]]
 
 ### [[M2Backend]]
 The backend; handles user interaction from the frontend and implements the provided tools
