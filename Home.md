@@ -13,7 +13,7 @@ The frontend; handles the user interface and displays the [[M2Canvas]]
 The backend; handles user interaction from the frontend and implements the provided tools
 
 ### The [[SketchMorph2-Tests]] category
-The tests; comprised of three classes that contain tests for various aspects of the project
+The tests; comprised of two classes that contain tests for various aspects of the project
 
 
 ## The [[Undo]] functionality
