@@ -3,8 +3,9 @@ This category contains two classes that are responsible for testing different as
 ## M2BackendTests
 This is where the main functionality (the tools, undo, etc.) gets tested. To test a tool, we simulate user input and compare the resulting image to an image that has been saved as a static class method of the test class. This means that we don't have to worry about comparing for instance a geometric form by its geometric properties but can just compare these two images pixel by pixel.
 
-https://www.hpi.uni-potsdam.de/hirschfeld/trac/SqueakCommunityProjects/wiki/squeak_faq#ObjektealsTextklassenseitigabspeichern
+[Wiki Entry](https://www.hpi.uni-potsdam.de/hirschfeld/trac/SqueakCommunityProjects/wiki/squeak_faq#ObjektealsTextklassenseitigabspeichern)
 
+**Example**:
 ```
 stream := WriteStream on: (String new).
 self backend form storeOn: stream.
