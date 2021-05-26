@@ -6,7 +6,7 @@ This is where the main functionality (the tools, undo, etc.) gets tested. To tes
 [Wiki Entry](https://www.hpi.uni-potsdam.de/hirschfeld/trac/SqueakCommunityProjects/wiki/squeak_faq#ObjektealsTextklassenseitigabspeichern)
 
 **Example**:
-```
+```smalltalk
 | stream methodStub |
 stream := WriteStream on: String new.
 formToSave storeOn: stream.
