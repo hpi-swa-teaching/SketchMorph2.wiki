@@ -7,9 +7,16 @@ This is where the main functionality (the tools, undo, etc.) gets tested. To tes
 
 **Example**:
 ```
-stream := WriteStream on: (String new).
-self backend form storeOn: stream.
-Transcript show: (stream contents).
+| stream methodStub |
+stream := WriteStream on: String new.
+formToSave storeOn: stream.
+
+methodStub := 'methodName
+	"This is an auto-generated method"
+	^ '.
+M2BackendTests classSide
+compile: methodStub, s contents
+classified: 'testing - forms'.
 ```
 
 ## MorphicMonetTests
