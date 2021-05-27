@@ -21,3 +21,4 @@ classified: 'testing - forms'.
 
 ## MorphicMonetTests
 This contains tests for the frontend. Tests in this class check if all the UI elements exist and do what they're supposed to.
+For more information about the framework used, see [here](https://github.com/hpi-swa-teaching/Morphic-Testing-Framework).
