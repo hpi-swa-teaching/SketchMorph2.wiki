@@ -1,10 +1,10 @@
-Wir arbeiten nach dem _Daily-Clean-Code-Prinzip_. Dazu gehört insbesondere, dass in jedem Commit, neben den üblichen Squeak-Smalltalk-Idiomen, folgende Standards eingehalten werden:
+We work according to the _Daily Clean Code principle_. In particular, this means that in every commit, in addition to the usual Squeak-Smalltalk idioms, the following standards are adhered to:
 
-- Keine Freizeilen nach Methodensignatur
-- Keine Freizeilen nach Variablendeklaration
-- Keine Punkte am Ende einer Methode
-- Final Newline (leer)
-- Characterlimit für Zeilen: 80
-- Umbrüche bei Blöcken, Schleifen etc.
-- alph. Sortierung von Instanz-/Klassenvariablen
-- Vorkommen von "a M2..." sollten durch "an M2..." ersetzt werden
+- No free lines after method signature 
+- No free lines after the variable declaration 
+- No points at the end of a method 
+- Final Newline (empty) 
+- Character limit for lines: 80 
+- Breaks in blocks, loops, etc. 
+- Alphabetical sorting of instance / class variables 
+- Occurrences of "a M2 ..." should be replaced by "an M2 ..."
