@@ -1,3 +1,5 @@
+Wir arbeiten nach dem _Daily-Clean-Code-Prinzip_. Dazu gehört insbesondere, dass in jedem Commit, neben den üblichen Squeak-Smalltalk-Idiomen, folgende Standards eingehalten werden:
+
 - Keine Freizeilen nach Methodensignatur
 - Keine Freizeilen nach Variablendeklaration
 - Keine Punkte am Ende einer Methode
