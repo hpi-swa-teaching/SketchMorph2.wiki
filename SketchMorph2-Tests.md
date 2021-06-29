@@ -14,7 +14,7 @@ formToSave storeOn: stream.
 methodStub := 'methodName
 	"This is an auto-generated method"
 	^ '.
-M2BackendTests classSide
+M2DrawingComponentTests classSide
 compile: methodStub, stream contents
 classified: 'testing - forms'.
 ```
