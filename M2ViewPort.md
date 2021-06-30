@@ -1,0 +1,1 @@
+This holds the form shown to the user in the [[canvas|M2Canvas]], which is the [[backend|M2Backend]] form, scaled according to the current zoom factor.
