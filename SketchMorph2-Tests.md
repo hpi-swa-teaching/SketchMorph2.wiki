@@ -5,7 +5,7 @@ This is where the main functionality (the tools, undo, etc.) gets tested. To tes
 
 [Wiki Entry](https://www.hpi.uni-potsdam.de/hirschfeld/trac/SqueakCommunityProjects/wiki/squeak_faq#ObjektealsTextklassenseitigabspeichern)
 
-**This code stores `formToSave` in the method `#methodName` in the `M2BackendTests` class**:
+**This code stores `formToSave` in the method `#methodName` in the `M2DrawingComponentTests` class**:
 ```smalltalk
 | stream methodStub |
 stream := WriteStream on: String new.
