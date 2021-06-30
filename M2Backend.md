@@ -8,7 +8,7 @@ A lot of the backend functionality is already included in the form class. It pro
 It is relatively easy to understand and use, but please note that unlike everything else in squeak, **form has a zero-based index**.
 
 ## Tools
-Currently, there are two types of tools:
+Currently, there are three types of tools:
 
 ### Brushes
 Examples: pencil, circle brush\
@@ -18,3 +18,6 @@ They modify the pen directly, giving it a different source form that is then dra
 Examples: circle, rectangle\
 These use a temporary form that gets drawn onto using parametrised descriptions of geometric shapes.
 These forms are then projected onto the main form.
+
+### Text
+This uses a temporary text morph that gets written into, which is then projected onto the main form.
