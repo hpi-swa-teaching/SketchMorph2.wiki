@@ -4,7 +4,7 @@ To get an overview about this project, have a look at this wiki, where some of t
 
 ## Components of this Project
 
-Obacht: Some of these component descriptions are outdated since the summer term 2021.
+**Obacht:** Some of these component descriptions are outdated since the summer term 2021.
 
 ### SketchMorph2
 Name of the package; includes the backend and frontend
