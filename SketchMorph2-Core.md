@@ -4,7 +4,7 @@ This handles the user interface and displays the [M2Canvas](https://github.com/h
 
 The MorphicMonet class contains code for setting up the UI and functions requiring file system interaction.
 
-Currently, the UI consists of a menu bar and the M2Canvas.
+Currently, the UI consists of a menu bar and the [M2Canvas](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Core#m2canvas).
 
 ### Menu Items
 The menu buttons are instanciated every time the frontend is opened. Each button has a specific class to generate it, containing at least the label and action. There are two types of menu items. To provide a common interface, the classes that generate them are both subclasses of the M2MenuItem class.
