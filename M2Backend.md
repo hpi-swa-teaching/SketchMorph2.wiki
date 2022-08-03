@@ -7,17 +7,3 @@ It also uses the M2UndoLevel and M2UserAction classes to implement [[Undo]] func
 A lot of the backend functionality is already included in the form class. It provides a way to draw with a pen by describing its movements.\
 It is relatively easy to understand and use, but please note that unlike everything else in squeak, **form has a zero-based index**.
 
-## Tools
-Currently, there are three types of tools:
-
-### Brushes
-Examples: pencil, circle brush\
-They modify the pen directly, giving it a different source form that is then drawn onto the form using a combination rule.
-
-### Geometric Tools
-Examples: circle, rectangle\
-These use a temporary form that gets drawn onto using parametrised descriptions of geometric shapes.
-These forms are then projected onto the main form.
-
-### Text
-This uses a temporary text morph that gets written into, which is then projected onto the main form.
