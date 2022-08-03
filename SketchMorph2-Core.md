@@ -14,7 +14,7 @@ The subclasses of this class generate buttons with a checkbox, i.e. to toggle th
 These generate buttons with an icon. Those buttons are used to select tools.
 
 ## M2Backend
-This class implements the functionality for drawing on an M2Canvas.\
+This class implements the functionality for drawing on an [M2Canvas](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Core#m2canvas).\
 It also uses the M2UndoLevel and M2UserAction classes to implement [[Undo]] functionality.
 
 #### The form class
