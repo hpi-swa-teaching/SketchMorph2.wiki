@@ -13,7 +13,7 @@ The subclasses of this class generate buttons with a checkbox, i.e. to toggle th
 #### M2IconMenuItem
 These generate buttons with an icon. Those buttons are used to select tools.
 
-## [[M2Backend]]
+## M2Backend
 This class implements the functionality for drawing on an [[M2Canvas]]. It contains a form and a pen to draw on that form.\
 It also uses the M2UndoLevel and M2UserAction classes to implement [[Undo]] functionality.
 
