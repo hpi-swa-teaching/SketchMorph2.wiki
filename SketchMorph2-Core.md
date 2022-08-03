@@ -1,4 +1,4 @@
-## [[MorphicMonet]]
+## MorphicMonet
 This name was chosen as a collective term for all frontend functionality.
 This handles the user interface and displays the [[M2Canvas]]
 
