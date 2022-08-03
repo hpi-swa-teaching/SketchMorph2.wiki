@@ -22,3 +22,6 @@ It also uses the M2UndoLevel and M2UserAction classes to implement [[Undo]] func
 #### The form class
 A lot of the backend functionality is already included in the form class. It provides a way to draw with a pen by describing its movements.\
 It is relatively easy to understand and use, but please note that unlike everything else in squeak, **form has a zero-based index**.
+
+## M2ViewPort
+This holds the form shown to the user in the [[canvas|M2Canvas]], which is the backend form, scaled according to the current zoom factor.
