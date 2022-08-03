@@ -30,4 +30,4 @@ This holds the form shown to the user in the canvas, which is the backend form, 
 This is an ImageMorph that displays the viewPort's form to the user and handles mouse input that it relays to the backend.
 
 ## M2Layer
-This class implements the new layer system.
+This class implements the new layer system. This allows the user to draw, edit and rename different layers and also the user can hide/show and toggle between layers. 
