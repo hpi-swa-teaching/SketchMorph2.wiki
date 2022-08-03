@@ -24,3 +24,7 @@ This uses a temporary text morph that gets written into, which is then projected
 ### Action Tools
 Examples: clear canvas, undo, export as PNG etc.\
 These are tools that are only a one-time action or a single click
+
+### Selection Tools
+There are 2 selection tool, Lasso and rectangle selection.
+With this tool you can select an area from the canvas, which will be copied to the clipboard and with the the help of insert selection, pasted onto the canvas.
