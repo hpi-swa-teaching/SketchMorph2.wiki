@@ -13,7 +13,7 @@ This package includes the backend and frontend
 This category implements all the Tools and Shapes in Morphic Monet
 
 ## [[The SketchMorph2-Tests Package|SketchMorph2-Tests]]
-The tests; comprised of two classes that contain tests for various aspects of the project
+This package consists the tests. It is comprised of two classes that contain tests for various aspects of the project
 
 ### The [[Undo]] functionality
 As how this works might not be completely intuitive at first glance, we explained it in a little more detail [[here|Undo]].
