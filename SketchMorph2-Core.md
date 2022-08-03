@@ -6,13 +6,6 @@ The MorphicMonet class contains code for setting up the UI and functions requiri
 
 Currently, the UI consists of a menu bar and the [M2Canvas](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Core#m2canvas).
 
-### Menu Items
-The menu buttons are instanciated every time the frontend is opened. Each button has a specific class to generate it, containing at least the label and action. There are two types of menu items. To provide a common interface, the classes that generate them are both subclasses of the M2MenuItem class.
-#### M2CheckBoxMenuItem
-The subclasses of this class generate buttons with a checkbox, i.e. to toggle the filling of geometric forms.
-#### M2IconMenuItem
-These generate buttons with an icon. Those buttons are used to select tools.
-
 ## M2Backend
 This class implements the functionality for drawing on an [M2Canvas](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Core#m2canvas).\
 It also uses the M2UndoLevel and M2UserAction classes to implement [[Undo]] functionality.
