@@ -12,6 +12,11 @@ This category is the core package which includes the backend and frontend
 ## [[The SketchMorph2-Tools Package|SketchMorph2-Tools]]
 This category implements all the Tools and Shapes in Morphic Monet
 
+
+## [[The SketchMorph2-MenuItems Package|SketchMorph2-MenuItems]]
+This category consists the tests. It is comprised of two classes that contain tests for various aspects of the project
+
+
 ## [[The SketchMorph2-Tests Package|SketchMorph2-Tests]]
 This category consists the tests. It is comprised of two classes that contain tests for various aspects of the project
 
