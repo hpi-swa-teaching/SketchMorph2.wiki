@@ -15,8 +15,9 @@ This category implements all the Tools and Shapes in Morphic Monet
 ### The [[SketchMorph2-Tests]] Package
 The tests; comprised of two classes that contain tests for various aspects of the project
 
+### The [[Undo]] functionality
+As how this works might not be completely intuitive at first glance, we explained it in a little more detail [[here|Undo]].
+
 ## [[Coding Standards]]
 Here you can find the coding standards that to be followed uniformly in the code
 
-## The [[Undo]] functionality
-As how this works might not be completely intuitive at first glance, we explained it in a little more detail [[here|Undo]].
