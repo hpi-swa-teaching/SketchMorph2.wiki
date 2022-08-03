@@ -1,1 +1,0 @@
-This is an ImageMorph that displays the [[viewPort's|M2ViewPort]] form to the user and handles mouse input that it relays to the [[backend|M2Backend]].
