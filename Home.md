@@ -16,7 +16,7 @@ The frontend; handles the user interface and displays the [[M2Canvas]]
 The backend; handles user interaction from the frontend
 
 ### [[SketchMorph2-Tools]]
-This category implements all the tools in Morphic Monet
+This category implements all the tools and shapes in Morphic Monet
 
 ### The [[SketchMorph2-Tests]] Package
 The tests; comprised of two classes that contain tests for various aspects of the project
