@@ -18,6 +18,6 @@ The tests; comprised of two classes that contain tests for various aspects of th
 ### The [[Undo]] functionality
 As how this works might not be completely intuitive at first glance, we explained it in a little more detail [[here|Undo]].
 
-## [[Coding Standards]]
-Here you can find the coding standards that to be followed uniformly in the code
+## Coding Standards
+Here you can find the [[Coding Standards]] that to be followed uniformly in the code
 
