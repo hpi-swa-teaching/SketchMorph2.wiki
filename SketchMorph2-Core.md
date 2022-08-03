@@ -21,4 +21,7 @@ This holds the form shown to the user in the [canvas](https://github.com/hpi-swa
 This is an ImageMorph that displays the [viewPort](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Core#m2viewport)'s form to the user and handles mouse input that it relays to the [backend](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Core#m2backend).
 
 ## M2Layer
-This class implements the new layer system. This allows the user to draw, edit and rename different layers and also the user can hide/show and toggle between layers. 
+This class implements the new layer system. This allows the user to draw, edit and rename different layers and also the user can hide/show and toggle between layers.
+
+##M2TemporaryGeometricMorph
+This class creates a temporary morph which is created by the user when they draws a [geometric shape](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Tools#geometric-tools) in the canvas. This allows the user to move or rotate the created [shapes](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Tools#geometric-tools) and then the user can project the shape on the canvas by clicking on the canvas or by selecting another tool. 
