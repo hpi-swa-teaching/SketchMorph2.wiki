@@ -22,10 +22,10 @@ A lot of the backend functionality is already included in the form class. It pro
 It is relatively easy to understand and use, but please note that unlike everything else in squeak, **form has a zero-based index**.
 
 ## M2ViewPort
-This holds the form shown to the user in the canvas, which is the backend form, scaled according to the current zoom factor.
+This holds the form shown to the user in the [canvas](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Core#m2canvas), which is the backend form, scaled according to the current zoom factor.
 
 ## M2Canvas
-This is an ImageMorph that displays the viewPort's form to the user and handles mouse input that it relays to the backend.
+This is an ImageMorph that displays the [viewPort](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Core#m2viewport)'s form to the user and handles mouse input that it relays to the [backend](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Core#m2backend).
 
 ## M2Layer
 This class implements the new layer system. This allows the user to draw, edit and rename different layers and also the user can hide/show and toggle between layers. 
