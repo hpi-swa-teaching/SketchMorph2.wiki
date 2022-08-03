@@ -1,4 +1,4 @@
-#### [[MorphicMonet]]
+## [[MorphicMonet]]
 This name was chosen as a collective term for all frontend functionality.
 This handles the user interface and displays the [[M2Canvas]]
 
@@ -6,19 +6,19 @@ The MorphicMonet class contains code for setting up the UI and functions requiri
 
 Currently, the UI consists of a menu bar and the [[M2Canvas]].
 
-##### Menu Items
+### Menu Items
 The menu buttons are instanciated every time the frontend is opened. Each button has a specific class to generate it, containing at least the label and action. There are two types of menu items. To provide a common interface, the classes that generate them are both subclasses of the M2MenuItem class.
-###### M2CheckBoxMenuItem
+#### M2CheckBoxMenuItem
 The subclasses of this class generate buttons with a checkbox, i.e. to toggle the filling of geometric forms.
-###### M2IconMenuItem
+#### M2IconMenuItem
 These generate buttons with an icon. Those buttons are used to select tools.
 
-#### [[M2Backend]]
+## [[M2Backend]]
 This class implements the functionality for drawing on an [[M2Canvas]]. It contains a form and a pen to draw on that form.\
 It also uses the M2UndoLevel and M2UserAction classes to implement [[Undo]] functionality.
 
 ***
 
-###### The form class
+#### The form class
 A lot of the backend functionality is already included in the form class. It provides a way to draw with a pen by describing its movements.\
 It is relatively easy to understand and use, but please note that unlike everything else in squeak, **form has a zero-based index**.
