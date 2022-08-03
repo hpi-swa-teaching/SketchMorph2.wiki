@@ -14,7 +14,7 @@ This category implements all the Tools and Shapes in Morphic Monet
 
 
 ## [[The SketchMorph2-MenuItems Package|SketchMorph2-MenuItems]]
-This category consists the tests. It is comprised of two classes that contain tests for various aspects of the project
+This category contains all the icon used in Morphic Monet menu.
 
 
 ## [[The SketchMorph2-Tests Package|SketchMorph2-Tests]]
