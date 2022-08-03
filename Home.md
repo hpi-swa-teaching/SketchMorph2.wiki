@@ -16,7 +16,7 @@ This category implements all the Tools and Shapes in Morphic Monet
 This category consists the tests. It is comprised of two classes that contain tests for various aspects of the project
 
 ### [[The Undo functionality|Undo]] 
-Here you can find the functionality of undo in detail as it can be unclear at the first glance in the code.
+Here you can find the functionality of undo in detail as it can be unclear in the first glance in the code.
 
 # Coding Standards
 Here you can find the [[Coding Standards]] that to be followed uniformly in the code
