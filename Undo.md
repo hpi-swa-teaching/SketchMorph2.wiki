@@ -1,7 +1,7 @@
 In general, there are two ways to implement undo functionality, each with its own advantages and drawbacks:
 
 ### Save State
-The idea of this approach is to save the state of the program (in our case the [[backend|M2Backend]]'s form) after each user interaction.\
+The idea of this approach is to save the state of the program (in our case the backend's form) after each user interaction.\
 The problem with that is that it uses a lot of memory to save a lossless bitmap after each step.
 
 ### Generate State
