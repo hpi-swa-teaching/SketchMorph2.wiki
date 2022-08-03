@@ -1,6 +1,6 @@
 ## MorphicMonet
 This name was chosen as a collective term for all frontend functionality.
-This handles the user interface and displays the M2Canvas
+This handles the user interface and displays the [M2Canvas](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Core#m2canvas)
 
 The MorphicMonet class contains code for setting up the UI and functions requiring file system interaction.
 
