@@ -25,3 +25,6 @@ It is relatively easy to understand and use, but please note that unlike everyth
 
 ## M2ViewPort
 This holds the form shown to the user in the [[canvas|M2Canvas]], which is the backend form, scaled according to the current zoom factor.
+
+## M2Canvas
+This is an ImageMorph that displays the viewPort's form to the user and handles mouse input that it relays to the backend.
