@@ -8,7 +8,7 @@ Currently, the UI consists of a menu bar and the [M2Canvas](https://github.com/h
 
 ## M2Backend
 This class implements the functionality for drawing on an [M2Canvas](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Core#m2canvas).\
-It also uses the M2UndoLevel and M2UserAction classes to implement [[Undo]] functionality.
+It also uses the M2UndoLevel and M2UserAction classes to implement [Undo](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Undo) functionality.
 
 #### The form class
 A lot of the backend functionality is already included in the form class. It provides a way to draw with a pen by describing its movements.\
