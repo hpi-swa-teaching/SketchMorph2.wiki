@@ -27,7 +27,7 @@ This category consists all UI elements of Morphic Monet
 ## [[The SketchMorph2-MenuItems Package|SketchMorph2-MenuItems]]
 This category contains all the icon used in Morphic Monet menu.
 
-#### [[The SketchMorph2-Undo Package|SketchMorph2-Undo]]
+## [[The SketchMorph2-Undo Package|SketchMorph2-Undo]]
 This category implements the udo function
 
 
