@@ -20,5 +20,3 @@ This holds the form shown to the user in the [canvas](https://github.com/hpi-swa
 ## M2Canvas
 This is an ImageMorph that displays the [viewPort](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Core#m2viewport)'s form to the user and handles mouse input that it relays to the [backend](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Core#m2backend).
 
-## M2TemporaryGeometricMorph
-This class creates a temporary morph which is created by the user when they draw a [geometric shape](https://github.com/hpi-swa-teaching/SketchMorph2/wiki/SketchMorph2-Tools#geometric-tools) in the canvas. This allows the user to move or rotate the created shapes and then the user can project the shape on the canvas by clicking on the canvas or by selecting another tool. 
