@@ -1,7 +1,7 @@
 ## M2HandleMorph
 This class implements the feature to resize and rotate geometric shapes.
 
-##M2PolygonMorph
+## M2PolygonMorph
 This class overwrites ```PolgonMorph``` in Squeak, so that the shapes have a custom border style.
 
 ## M2TemporaryGeometricMorph
