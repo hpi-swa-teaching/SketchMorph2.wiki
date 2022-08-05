@@ -16,7 +16,7 @@ This category implements all the Tools in Morphic Monet
 This category implements all the Shapes in Morphic Monet
 
 ## [[The SketchMorph2-Tools-Helpers Package|SketchMorph2-Tools-Helpers]]
-This category implements all the helüer classes required for a tool in Morphic Monet
+This category implements all the helper classes required for a tool in Morphic Monet
 
 ## [[The SketchMorph2-Layers Package|SketchMorph2-Layers]]
 This category implements the new layer system
